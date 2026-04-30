@@ -1,0 +1,4 @@
+En entornos he elegido un archivo .drawio ya que usamos esa app para los diagramas.
+En lenguaje he elegido un archivo .html ya que nos dedicamos en la asignatura ha crear páginas web.
+En programación he elegido un archivo .java ya que para programar usamos java con intellij.
+En Sistemas he elegido un archivo .pkt que es un archivo de packet tracer para crear redes.

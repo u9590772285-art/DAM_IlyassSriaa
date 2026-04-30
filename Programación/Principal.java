@@ -13,7 +13,7 @@ public class Principal {
                 System.out.println(y);
         }
         //borrar
-        System.out.println("puedes borrar");
+        System.out.println("no puedes borrar");
         Contacto patron_borrado=new Contacto("Sira");
         agenda.remove(patron_borrado);
         for (Contacto z:agenda)
